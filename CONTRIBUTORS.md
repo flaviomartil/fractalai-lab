@@ -8,7 +8,7 @@ la evidencia. Los reportes de reproducción cuentan coincidan o no. En orden de 
 
 | Date / Fecha | Name / Nombre | Experiment / Experimento | Contribution / Aporte | Evidence / Evidencia |
 |---|---|---|---|---|
-| — | *Yours could be the first / La suya puede ser la primera* | — | — | — |
+| 12 de diciembre de 2026 | Flavio Martil | E8: re-ejecución determinista (fractal-learner) | Reproduje E8: trayectoria idéntica byte a byte | [issue re-ejecución](https://github.com/flaviomartil/fractal-learner/issues/1) |
 
 To be added, open an issue or PR; to be removed or listed as anonymous, email
 helloinvestor@fractalai.net.co. / Para aparecer, abra un *issue* o PR; para salir o figurar como anónimo,
