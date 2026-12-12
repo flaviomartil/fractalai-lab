@@ -28,7 +28,7 @@ matched or not. See also [`CONTRIBUTORS.md`](../CONTRIBUTORS.md).
 
 | # | Persona / Person | Qué hizo / What | Resultado / Result | Evidencia / Evidence |
 |---|---|---|---|---|
-| — | Nadie todavía / Nobody yet | — | — | — |
+| 12 de diciembre de 2026 | Flavio Martil | Re-ejecución E8 (fractal-learner, preset athena, --steps 30 --threads 4) | Coincidió: cmp sin salida; trayectoria_root = 86cd42c32a31ccffd55cc88cc43cc14cf7af8eeb3e523ef57497ab94f38a19e6 | [issue re-ejecución](https://github.com/flaviomartil/fractal-learner/issues/1) |
 
 ## Lo que no afirmamos
 
